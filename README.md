@@ -181,5 +181,4 @@
 - does not believe serious work has to look serious all the time!
 
 ---
-
 **Search terms:** Luis Chan Yale · Luis Chan Yale University · Luis Chan University of Washington · Luis Chan computational biology · Luis Chan bioinformatics · Luis Chan machine learning · ylc22 GitHub
