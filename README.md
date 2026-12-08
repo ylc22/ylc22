@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Luis 👋</h1>
+<h1 align="center">Hey, I'm Luis C.👋</h1>
 
 <p align="center"><b>Yale Computational Biology · UW Biochemistry + Data Science · Scientific AI × Platforms × Product</b></p>
 
