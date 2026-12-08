@@ -1,17 +1,17 @@
-<h1 align="center">Hey, I'm Luis C.👋</h1>
+<h1 align="center">Hey, I'm Luis C. 👋</h1>
 
-<p align="center"><b>Yale Computational Biology · UW Biochemistry + Data Science · Scientific AI × Platforms × Product</b></p>
+<p align="center"><b>Yale Computational Biology · UW Biochemistry + Data Science · ML × Biology × Platforms</b></p>
 
 <p align="center">
-  <img src="assets/profile-loop.svg" alt="Animated biology ML product banner" width="900">
+  <img src="assets/profile-loop.svg" alt="Animated biology ML banner" width="900">
 </p>
 
 <p align="center">
-  <img src="assets/bouncing-cat.svg" alt="Cute animated cat bouncing across the README" width="100%">
+  <img src="assets/bouncing-cat.svg" alt="Animated cat" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://ylc22.github.io/">Personal Website</a> ·
+  <a href="https://ylc22.github.io/">Website</a> ·
   <a href="https://github.com/ylc22">GitHub</a> ·
   <a href="https://leetcode.com/u/luischan22/">LeetCode</a>
 </p>
@@ -20,103 +20,42 @@
   <img src="https://komarev.com/ghpvc/?username=ylc22&label=Profile%20Views" alt="profile views" />
 </p>
 
-## 👋 About me, but in bullets
+## About
 
-- 🧬 **Yale MS in Computational Biology & Bioinformatics**
-- 🧪 **UW BS in Biochemistry + Data Science**
-- 🤖 I build **ML and AI systems for biology**, from protein and clinical problems to single-cell perturbation modeling and evidence retrieval
-- 🛠️ I’ve worked across **research, product, solutions engineering, scientific platforms, and production AI**
-- 🧠 I enjoy turning messy science into systems people can actually use and trust
-- 📦 I like projects that go all the way from **data → model/retrieval → API → product**
-
-## 🧪 Things I’ve worked on
-
-- 🤖 **Production AI / evidence systems**
-  - retrieval + grounded synthesis
-  - evaluation + abstention
-  - APIs, observability, CI, and deployment
-
-- 🧬 **Protein design / protein ML**
-  - Baker Lab / Institute for Protein Design
-  - OpenProtein.AI
-  - Shape Therapeutics
-
-- 🏥 **Bioinformatics + scientific infrastructure**
-  - NIH-facing workflows
-  - Nextflow
-  - clinical / biomedical data
-  - cloud deployments
-
-- 🧑‍💻 **Life-sciences solutions engineering**
-  - Domino Data Lab
-  - ML demos
-  - scientific workflows
-  - “how do we make this actually work for users?”
+- 🧬 **Yale MS, Computational Biology & Bioinformatics**
+- 🧪 **UW BS, Biochemistry + Data Science**
+- 🤖 Building ML systems across **single-cell biology, protein ML, biomedical data, and scientific AI**
+- ⚙️ Experience spanning **research, bioinformatics, solutions engineering, cloud, and product**
+- 📦 I like taking projects from **data → modeling → API → usable system**
 
 ## 🚀 Featured projects
 
-- 🧫 [**Cell Perturbation ML Platform**](https://github.com/ylc22/cell-perturbation-ml-platform)
-  - single-cell perturbation response modeling with leakage-aware evaluation
-  - DuckDB + SQL analytics, experiment registry, FastAPI inference, drift monitoring
-  - Docker + CI + AWS production reference architecture
-  - designed to show end-to-end data science, ML engineering, bioinformatics, and solutions architecture
+- 🧫 [**Cell Perturbation ML Platform**](https://github.com/ylc22/cell-perturbation-ml-platform)  
+  Single-cell perturbation modeling with DuckDB/SQL, leakage-aware evaluation, experiment tracking, FastAPI, drift monitoring, Docker, CI, and AWS architecture.
 
-- 🔎 [**Biomed Evidence Engine**](https://github.com/ylc22/biomed-evidence-engine)
-  - production-style scientific evidence assistant
-  - hybrid retrieval + citation-first answers + explicit abstention
-  - eval harness, FastAPI, observability, Docker, CI, React/TypeScript
-  - built around trustworthy AI system design rather than a notebook demo
+- 🔎 [**Biomed Evidence Engine**](https://github.com/ylc22/biomed-evidence-engine)  
+  Scientific evidence assistant with hybrid retrieval, grounded citations, abstention, evaluation, observability, FastAPI, React, Docker, and CI.
 
-- ⚙️ [**Scientific Workflow Control Plane**](https://github.com/ylc22/scientific-workflow-control-plane)
-  - FastAPI + SQLite + Streamlit
-  - job orchestration, retries, idempotency, metrics
-  - Docker + CI + tests
-  - production-style scientific platform / FDE engineering
+- ⚙️ [**Scientific Workflow Control Plane**](https://github.com/ylc22/scientific-workflow-control-plane)  
+  Scientific job orchestration with persistence, retries, cancellation, idempotency, metrics, FastAPI, Streamlit, Docker, and CI.
 
-- 🧬 [**Protein Property Predictor**](https://github.com/ylc22/protein-property-predictor)
-  - protein ML
-  - interpretable sequence features
-  - API + Streamlit + CI
-  - considerably less toy-ish than its first version
+- 🧬 [**Protein Property Predictor**](https://github.com/ylc22/protein-property-predictor)  
+  Interpretable protein sequence modeling with API, Streamlit interface, testing, and CI.
 
-- 🧪 [**RNAseq Insight**](https://github.com/ylc22/rnaseq-insight)
-  - RNA-seq analysis
-  - PCA
-  - differential expression
-  - FDR control
-  - reproducible workflows
+- 🧪 [**RNAseq Insight**](https://github.com/ylc22/rnaseq-insight)  
+  Reproducible RNA-seq analysis with PCA, differential expression, FDR control, visualization, and tests.
 
-- 🏥 [**Clinical Risk Lab**](https://github.com/ylc22/clinical-risk-lab)
-  - calibrated healthcare ML
-  - subgroup auditing
-  - explainability
-  - validation
+- 🏥 [**Clinical Risk Lab**](https://github.com/ylc22/clinical-risk-lab)  
+  Healthcare ML focused on calibration, subgroup auditing, explainability, and validation.
 
-- 🥊 [**UFC Vibes Lab**](https://github.com/ylc22/ufc-vibes-lab)
-  - unsupervised clustering
-  - fighter archetypes
-  - “Human Backpack Score”
-  - proof that data science does not always have to look miserable
+- 🥊 [**UFC Vibes Lab**](https://github.com/ylc22/ufc-vibes-lab)  
+  Unsupervised clustering of fighter archetypes, including the highly scientific “Human Backpack Score.”
 
-## 🌍 Open-source contributions
+## 🌍 Open source
 
-- 🧩 I contribute to public repositories when I can add something concrete rather than drive-by noise
-- 📝 Recent example: implementation guidance on [PITBridge #7](https://github.com/dev-belly/PITBridge/issues/7) around pandas/CSV adapters, temporal validation, revisions, tombstones, and missing-value handling
-- 🔍 I like contributions where I can read the existing contract first, identify edge cases, and leave something maintainers can actually use
-- 🦈 I care more about substantive contributions and useful review than activity for activity’s sake
+Recent contribution: implementation guidance on [PITBridge #7](https://github.com/dev-belly/PITBridge/issues/7) covering pandas/CSV adapters, temporal validation, revisions, tombstones, and missing-value handling.
 
-## 🧠 My preferred workflow
-
-- find an interesting problem
-- get the data
-- clean the data
-- complain about the data
-- clean it again
-- build the model
-- realize the simple baseline is annoyingly strong
-- build something people can actually interact with
-
-## 🛠️ Tools I use
+## 🛠️ Tools
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
@@ -131,18 +70,12 @@
   <img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white" />
 </p>
 
-## 📈 GitHub stuff
+## 📈 GitHub
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ylc22&show_icons=true&hide_border=true&include_all_commits=true&count_private=false" alt="Luis Chan GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ylc22&layout=compact&hide_border=true&langs_count=6" alt="Luis Chan top languages" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ylc22&hide_border=true" alt="Luis Chan GitHub streak" />
-</p>
-
-## 📈 Contribution activity
 
 [![Luis Chan GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ylc22&hide_border=true&area=true)](https://github.com/ylc22)
 
@@ -154,31 +87,8 @@
   </a>
 </p>
 
-## ⚽ Outside of work
+## ⚽ Outside work
 
-- ⚽ soccer
-- 🏀 basketball
-- 🏃 running
-- 🥊 kickboxing
-- 🥋 BJJ
-- ♟️ chess
-- 🎹 piano
-- 💪 gym
-- 📚 reading
-
-## 💬 A line I like
+⚽ Soccer · 🏀 Basketball · 🏃 Running · 🥊 Kickboxing · 🥋 BJJ · ♟️ Chess · 🎹 Piano · 💪 Gym · 📚 Reading
 
 > “The credit belongs to the man who is actually in the arena.” — Theodore Roosevelt
-
----
-
-### TL;DR
-
-- biology person who likes ML and systems
-- ML person who still cares about biology
-- likes building trustworthy AI and scientific products people can use
-- likes serious work
-- does not believe serious work has to look serious all the time!
-
----
-**Search terms:** Luis Chan Yale · Luis Chan Yale University · Luis Chan University of Washington · Luis Chan computational biology · Luis Chan bioinformatics · Luis Chan machine learning · ylc22 GitHub
